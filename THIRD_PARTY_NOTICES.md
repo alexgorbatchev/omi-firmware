@@ -7028,7 +7028,7 @@ The SPDX license identifier of every third-party source file compiled into the i
 
 | SPDX identifier | Sources |
 | :--- | ---: |
-| Apache-2.0 | 205 |
+| Apache-2.0 | 204 |
 | Apache-2.0 OR GPL-2.0-or-later | 91 |
 | BSD-3-Clause | 42 |
 | LicenseRef-Nordic-5-Clause | 8 |
@@ -7078,7 +7078,6 @@ zephyr/drivers/audio/dmic_nrfx_pdm.c
 zephyr/drivers/bluetooth/hci/ipc.c
 zephyr/drivers/bluetooth/hci/nrf53_support.c
 zephyr/drivers/clock_control/clock_control_nrf.c
-zephyr/drivers/console/uart_console.c
 zephyr/drivers/disk/sdmmc_subsys.c
 zephyr/drivers/entropy/entropy_bt_hci.c
 zephyr/drivers/flash/flash_page_layout.c
@@ -7105,7 +7104,6 @@ zephyr/drivers/sdhc/sdhc_spi.c
 zephyr/drivers/sensor/st/lsm6dsl/lsm6dsl.c
 zephyr/drivers/sensor/st/lsm6dsl/lsm6dsl_i2c.c
 zephyr/drivers/sensor/st/lsm6dsl/lsm6dsl_spi.c
-zephyr/drivers/serial/uart_nrfx_uarte.c
 zephyr/drivers/spi/spi_nrfx_common.c
 zephyr/drivers/spi/spi_nrfx_spim.c
 zephyr/drivers/timer/nrf_rtc_timer.c
@@ -7113,6 +7111,7 @@ zephyr/drivers/timer/sys_clock_init.c
 zephyr/drivers/watchdog/wdt_nrfx.c
 zephyr/kernel/busy_wait.c
 zephyr/kernel/device.c
+zephyr/kernel/events.c
 zephyr/kernel/fatal.c
 zephyr/kernel/idle.c
 zephyr/kernel/init.c
@@ -7229,7 +7228,7 @@ zephyr/subsys/mgmt/mcumgr/transport/src/smp_bt.c
 zephyr/subsys/mgmt/mcumgr/transport/src/smp_reassembly.c
 zephyr/subsys/mgmt/mcumgr/util/src/zcbor_bulk.c
 zephyr/subsys/pm/device.c
-zephyr/subsys/pm/device_system_managed.c
+zephyr/subsys/pm/device_runtime.c
 zephyr/subsys/random/random_entropy_device.c
 zephyr/subsys/sd/sd.c
 zephyr/subsys/sd/sd_ops.c
